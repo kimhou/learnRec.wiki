@@ -1,6 +1,6 @@
 # Unity3D学习记录
 
-## Instance实现方法
+### Instance实现方法
 ```C#
 public static EventManager instance
 {

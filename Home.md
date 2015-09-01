@@ -1,1 +1,1 @@
-Welcome to the learnRec wiki!
+# 学习日志,记录
